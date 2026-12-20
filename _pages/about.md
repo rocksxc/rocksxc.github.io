@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 ------
-Hello! My name is Xingchen SHA and I also go by Patrick. I am a first-year Ph.D. student in the [Computer Science Department](https://www.mccormick.northwestern.edu/computer-science/) at Northwestern University. I am fortunate to be advised by [Edith Elkind](https://sagemath.openbsd.amsterdam/edith/). I completed my undergraduate studies jointly at Columbia University and the City University of Hong Kong, earning a bachelor’s degree from each institution.
+Hello! My name is Xingchen SHA and I also go by Patrick. I am a second-year Ph.D. student in the [Computer Science Department](https://www.mccormick.northwestern.edu/computer-science/) at Northwestern University. I am fortunate to be advised by [Edith Elkind](https://sagemath.openbsd.amsterdam/edith/). I completed my undergraduate studies jointly at Columbia University and the City University of Hong Kong, earning a bachelor’s degree from each institution.
 
 During my time at CityU, I had the privilege of working with 
 [Hau Chan](https://cse.unl.edu/~hchan/), [Vincent Chau](https://cse.seu.edu.cn/2021/0318/c23024a364637/page.htm), [Ken C. K. Fong](https://scholars.ln.edu.hk/en/persons/chi-kit-ken-fong), [Minming Li](https://www.cs.cityu.edu.hk/~minmli/), [Pinyan Lu](http://pinyanlu.com/) and [Jialin Zhang](http://english.ict.cas.cn/people/scien/bln/202303/t20230315_328233.html).
