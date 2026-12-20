@@ -76,6 +76,8 @@ author:
 publication_category:
   review:
     title: 'Under Review'
+  working:
+    title: 'Working Papers'
   journals:
     title: 'Journal Articles'
   manuscripts:
