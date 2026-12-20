@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 {% include base_path %}
-[Downlonad CV](/files/CV_Resume.pdf) (Last Updated: Aug 2026)
+[Download CV](/files/CV_Resume.pdf) (Last Updated: Aug 2026)
 
 <!--
 Education
