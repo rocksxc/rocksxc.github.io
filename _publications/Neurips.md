@@ -4,8 +4,8 @@ pub_authors: 'Xingchen Sha, Jeremy Vollen, Matthew M. Casey, Edith Elkind'
 collection: publications
 category: review
 permalink: /publication/Neurips
-venue: 'Submitted to <i> The 40th Annual Conference on Neural Information Processing Systems (NeurIPS 2026)</i>'
-date: 2026-5-01
+venue: 'Submitted to <i>The 44th International Conference on Machine Learning (ICML 2027)</i>'
+date: 2026-12-20
 paperurl: '../files/neurips.pdf'
 ---
 
