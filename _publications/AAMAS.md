@@ -4,7 +4,7 @@ pub_authors: 'Nguyen T Thach, Xingchen Sha, Hau Chan'
 collection: publications
 category: conferences
 permalink: /publication/AAMAS
-venue: 'The 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2026)</i>'
+venue: '<i>The 25th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2026)</i>'
 date: 2025-12-21
 ---
 

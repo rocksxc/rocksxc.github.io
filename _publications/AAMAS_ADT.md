@@ -4,7 +4,7 @@ pub_authors: 'Haris Aziz, Hau Chan, Xingchen Sha, Toby Walsh, Lirong Xia *'
 collection: publications
 category: review
 permalink: /publication/AAMAS_ADT
-venue: 'Submitted to <i> The 35th International Joint Conference on Artificial Intelligence (IJCAI-ECAI 2026)</i>'
-date: 2026-1-02
+venue: 'Submitted to <i>The 36th International Joint Conference on Artificial Intelligence (IJCAI 2027)</i>'
+date: 2026-12-20
 ---
 

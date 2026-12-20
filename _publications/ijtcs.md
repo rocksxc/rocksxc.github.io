@@ -1,6 +1,6 @@
 ---
 title: "Randomized Strategyproof Mechanisms for Multi-stage Facility Location Problem with Capacity Constraints"
-pub_authors: 'Ken Fong, Xingchen Sha, Hau Chan, Vincent Chau and Wai Lun Lo'
+pub_authors: 'Ken C. K. Fong, Xingchen Sha, Hau Chan, Vincent Chau, Wai Lun Lo'
 collection: publications
 category: conferences
 permalink: /publication/ijtcs
