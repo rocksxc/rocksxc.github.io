@@ -31,7 +31,7 @@ In the fall of 2024, I visited the University of Southern California for one wee
 
 <!--I am also part of the Decentralized Finance and Game Theory Seminar hosted by [Jason Milionis](https://jasonmili.github.io/), where I studied blockchain technologies, auction-based lending protocols, liquidations, and Sybil-resistant governance mechanisms. -->
 
-My research lies at the intersection of algorithmic game theory, computational social choice, and machine learning. I study fairness and proportionality in collective decision-making, such as participatory budgeting and facility location, with a focus on mechanism design. I also work on fair ranking when user attention is uncertain, and on large language models: whether they faithfully reflect the diversity of human opinions when used as simulated populations, and how they can help design participatory budgeting rules.
+My current research interests include, but are not limited to, computational social choice, algorithmic fairness, and pluralistic alignment. I am proactive and open to exploring new topics, always eager to engage with emerging research areas.
 
 <!--During my undergraduate journey, I have had the privilege of working under the guidance of several esteemed professors: [Antoni B. Chan](https://www.cs.cityu.edu.hk/~abchan/), , , , , ,  [list in chronological order].
 [Vincent Chau](https://cse.seu.edu.cn/2021/0318/c23024a364637/page.htm), [Ken Fong](https://scholars.ln.edu.hk/en/persons/chi-kit-ken-fong), [Wai Lun Lo](https://cs.chuhai.edu.hk/dr-lo/?lang=en), [Jialin Zhang](http://english.ict.cas.cn/people/scien/bln/202303/t20230315_328233.html),-->
